@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#FFF5F7">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ВЫБЕРИТЕ УРОВЕНЬ"
+        android:textColor="#E88AA8"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/level1Button"
+        android:layout_width="280dp"
+        android:layout_height="70dp"
+        android:text="🍬 НАЧИНАЮЩИЙ 🍬"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#E88AA8"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/level2Button"
+        android:layout_width="280dp"
+        android:layout_height="70dp"
+        android:text="🍭 СЛАДКИЙ ВЫЗОВ 🍭"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#9CCFE7"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/level3Button"
+        android:layout_width="280dp"
+        android:layout_height="70dp"
+        android:text="💣 БОМБОВЫЙ ХАОС 💣"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#B8A1D9"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/backButton"
+        android:layout_width="200dp"
+        android:layout_height="55dp"
+        android:text="НАЗАД"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#A89BA3" />
+
+</LinearLayout>
