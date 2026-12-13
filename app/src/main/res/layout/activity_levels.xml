@@ -5,13 +5,13 @@
     android:orientation="vertical"
     android:gravity="center"
     android:padding="24dp"
-    android:background="#FFF5F7">
+    android:background="@drawable/bg_levels">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="ВЫБЕРИТЕ УРОВЕНЬ"
-        android:textColor="#E88AA8"
+        android:textColor="#754968"
         android:textSize="28sp"
         android:textStyle="bold"
         android:layout_marginBottom="32dp" />
@@ -22,8 +22,8 @@
         android:layout_height="70dp"
         android:text="🍬 НАЧИНАЮЩИЙ 🍬"
         android:textSize="16sp"
-        android:textColor="#FFFFFF"
-        android:backgroundTint="#E88AA8"
+        android:textColor="#65445A"
+        android:backgroundTint="#F0A5C0"
         android:layout_marginBottom="16dp" />
 
     <Button
@@ -32,8 +32,8 @@
         android:layout_height="70dp"
         android:text="🍭 СЛАДКИЙ ВЫЗОВ 🍭"
         android:textSize="16sp"
-        android:textColor="#FFFFFF"
-        android:backgroundTint="#9CCFE7"
+        android:textColor="#65445A"
+        android:backgroundTint="#9ACFE2"
         android:layout_marginBottom="16dp" />
 
     <Button
@@ -42,8 +42,8 @@
         android:layout_height="70dp"
         android:text="💣 БОМБОВЫЙ ХАОС 💣"
         android:textSize="16sp"
-        android:textColor="#FFFFFF"
-        android:backgroundTint="#B8A1D9"
+        android:textColor="#65445A"
+        android:backgroundTint="#E8C77D"
         android:layout_marginBottom="32dp" />
 
     <Button
@@ -52,6 +52,6 @@
         android:layout_height="55dp"
         android:text="НАЗАД"
         android:textColor="#FFFFFF"
-        android:backgroundTint="#A89BA3" />
+        android:backgroundTint="#E9A982" />
 
 </LinearLayout>

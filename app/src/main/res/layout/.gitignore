@@ -1,0 +1,25 @@
+
+# Android Studio
+.idea/
+*.iml
+.gradle/
+local.properties
+
+# Build files
+build/
+**/build/
+
+# Android generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
